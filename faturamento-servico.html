@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faturamento Serviço – Relatório Mineração XCMG</title>
+  <style>
+    :root {
+      --azul: #0062B0;
+      --amarelo: #ffc05a;
+      --cinza-claro: #f4f7fa;
+      --branco: #ffffff;
+      --texto: #333333;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--cinza-claro);
+      color: var(--texto);
+    }
+    header {
+      background-color: var(--azul);
+      color: var(--branco);
+      padding: 60px 40px;
+      text-align: center;
+    }
+    header .logo {
+      max-height: 80px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    header p.subtitle {
+      margin: 8px 0 0;
+      font-size: 16px;
+      font-weight: 300;
+      opacity: 0.9;
+    }
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: var(--branco);
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .container h2 {
+      color: var(--azul);
+      border-left: 6px solid var(--amarelo);
+      padding-left: 12px;
+      margin-top: 0;
+    }
+    .container p, .container .resumo {
+      line-height: 1.6;
+    }
+    .resumo {
+      background: #f9fafc;
+      padding: 20px;
+      border-left: 5px solid var(--azul);
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px 0;
+      background-color: var(--azul);
+      color: var(--branco);
+      text-align: center;
+      font-size: 14px;
+    }
+    footer img.footer-logo {
+      max-height: 50px;
+      margin-bottom: 12px;
+    }
+    .grafico {
+      width: 100%;
+      margin-top: 30px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+        <h1>Relatório Mineração – XCMG</h1>
+    <p class="subtitle">Faturamento de Serviço</p>
+  </header>
+
+  <div class="container">
+
+    <p>Esse relatório busca consolidar os valores faturados pelos serviços prestados, permitindo análise de desempenho, comparação entre períodos e apoio à tomada de decisões estratégicas.</p>
+    <h2>Resumo de Faturamento</h2>
+
+    <div class="resumo">
+      <p><strong>Mês de Novembro:</strong> R$ 237.645,51</p>
+      <p><strong>Maior faturamento (serviço) em 2025:</strong> Mina S11D – R$ 1.277.540,22</p>
+      <p><strong>Mês de maior faturamento no ano:</strong> Setembro/2025 – R$ 2.649.539,17 (incluindo montagem da máquina XE5600 em Carajás)</p>
+    </div>
+
+    <h2>Descrição e Observações</h2>
+    <p>Atualmente, nosso maior faturamento no departamento de serviço é o proveniente da Mina S11D da Vale, correspondendo a R$ 1.277.540,22 em 2025. O mês de maior faturamento foi Setembro de 2025, com R$ 2.649.539,17 — quando foi paga a montagem da máquina XE5600 na região de Carajás.</p>
+    <!-- Gráfico 1 -->
+    <h2>Tabela Faturamento – Serviços (Resumo)</h2>
+    <img src="img/faturamento serviço.png" alt="Tabela Faturamento Serviço" class="grafico">
+    <!-- Gráfico 2 -->
+    <h2>Evolução Faturamento (até Novembro 2025)</h2>
+    <img src="img/evolução faturamento.png" alt="Gráfico Evolução Faturamento" class="grafico">
+
+    <!-- Escrita 2 -->
+    <div class="resumo">
+      <p><strong>Até Novembro — média mensal aproximada:</strong> R$ 512.507,73</p>
+      <p><strong>Em Setembro tivemos um faturamento expressivo:</strong> R$ 2.649.539,17 montagem da XE5600 na Vale, mina de Carajás.</p>
+    </div>
+  </div>
+
+  <footer>
+    <img src="img/logo XCMG.png" class="footer-logo" alt="Logo XCMG">
+    <p>XCMG Brasil • Mineração • 2025</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protocolo – Relatório Mineração XCMG</title>
+  <style>
+    :root {
+      --azul: #0062B0;
+      --amarelo: #ffc05a;
+      --cinza-claro: #f4f7fa;
+      --branco: #ffffff;
+      --texto: #333333;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--cinza-claro);
+      color: var(--texto);
+    }
+    header {
+      background-color: var(--azul);
+      color: var(--branco);
+      padding: 60px 40px;
+      text-align: center;
+    }
+    header .logo {
+      max-height: 80px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    header p.subtitle {
+      margin: 8px 0 0;
+      font-size: 16px;
+      font-weight: 300;
+      opacity: 0.9;
+    }
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: var(--branco);
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .container h2 {
+      color: var(--azul);
+      border-left: 6px solid var(--amarelo);
+      padding-left: 12px;
+      margin-top: 0;
+    }
+    .container p, .container .resumo {
+      line-height: 1.6;
+    }
+    .resumo {
+      background: #f9fafc;
+      padding: 20px;
+      border-left: 5px solid var(--azul);
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+    img.figure {
+      width: 100%;
+      margin: 30px 0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    .legend {
+      font-size: 14px;
+      color: #555;
+      text-align: center;
+      margin-top: -15px;
+      margin-bottom: 30px;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px 0;
+      background-color: var(--azul);
+      color: var(--branco);
+      text-align: center;
+      font-size: 14px;
+    }
+    footer img.footer-logo {
+      max-height: 50px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Relatório Mineração – XCMG</h1>
+    <p class="subtitle">Controle de Protocolos</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Sessão 1: Protocolos Abertos -->
+    <h2>Protocolos Abertos</h2>
+    <div class="resumo">
+      <p>Fechamos a primeira quinzena de novembro com protocolos abertos originados em outubro: <strong>20 protocolos</strong> em aberto, atualmente em tratamento.</p>
+      <p>Estamos em declínio no número de protocolos abertos, conforme indicado no gráfico abaixo.</p>
+    </div>
+
+    <h3>Histórico de Protocolos Abertos</h3>
+    <img src="img/protocolos-abertos-historico.png" alt="Histórico Protocolos Abertos" class="figure">
+    <div class="legend">Gráfico: histórico de protocolos abertos — tendência de redução.</div>
+
+    <!-- Sessão 2: Análise de Protocolos Fechados -->
+    <h2>Análise de Protocolos Fechados – Novembro 2025</h2>
+    <div class="resumo">
+      <p>Total de protocolos fechados no mês: <strong>313</strong></p>
+      <p>Desses, <strong>276 foram concluídos dentro do prazo</strong>, e <strong>43 fora do prazo</strong>.</p>
+      <p>Índice de protocolos fechados no prazo: <strong>86,94%</strong> — acima da meta de 80%.</p>
+      <p>Apesar de termos fechado protocolos atrasados, o desempenho geral superou a meta. A expectativa para dezembro é ainda melhor.</p>
+    </div>
+
+    <h3>Fechados no Mês</h3>
+    <img src="img/protocolos-fechados-mes.png" alt="Protocolos Fechados no Mês" class="figure">
+    <div class="legend">Gráfico: protocolos fechados — comparativo dentro/fora do prazo em novembro 2025.</div>
+
+    <h3>Evolução Anual de Protocolos Fechados</h3>
+    <img src="img/protocolos-fechados-anual.png" alt="Protocolo Fechados por Ano" class="figure">
+    <div class="legend">Gráfico: evolução dos protocolos fechados ao longo do ano.</div>
+
+  </div>
+
+  <footer>
+    <img src="img/logo XCMG.png.png" class="footer-logo" alt="Logo XCMG">
+    <p>XCMG Brasil • Mineração • 2025</p>
+  </footer>
+
+</body>
+</html>

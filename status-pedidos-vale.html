@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acompanhamento de Pedidos – Vale | Relatório Mineração XCMG</title>
+  <style>
+    :root {
+      --azul: #0062B0;
+      --amarelo: #ffc05a;
+      --cinza-claro: #f4f7fa;
+      --branco: #ffffff;
+      --texto: #333333;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--cinza-claro);
+      color: var(--texto);
+    }
+    header {
+      background-color: var(--azul);
+      color: var(--branco);
+      padding: 60px 40px;
+      text-align: center;
+    }
+    header .logo {
+      max-height: 80px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    header p.subtitle {
+      margin: 8px 0 0;
+      font-size: 16px;
+      font-weight: 300;
+      opacity: 0.9;
+    }
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: var(--branco);
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .container h2 {
+      color: var(--azul);
+      border-left: 6px solid var(--amarelo);
+      padding-left: 12px;
+      margin-top: 0;
+    }
+    .container p, .container .resumo {
+      line-height: 1.6;
+    }
+    .resumo {
+      background: #f9fafc;
+      padding: 20px;
+      border-left: 5px solid var(--azul);
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+    img.grafico {
+      width: 100%;
+      margin: 30px 0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    .legend {
+      font-size: 14px;
+      color: #555;
+      text-align: center;
+      margin-top: -15px;
+      margin-bottom: 30px;
+    }
+    footer {
+      margin-top: 60px;
+      padding: 20px 0;
+      background-color: var(--azul);
+      color: var(--branco);
+      text-align: center;
+      font-size: 14px;
+    }
+    footer img.footer-logo {
+      max-height: 50px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Relatório Mineração – XCMG</h1>
+    <p class="subtitle">Acompanhamento de Pedidos – Vale</p>
+  </header>
+
+  <div class="container">
+
+    <!-- Seção 1: Status do Pedido -->
+    <h2>Status do Pedido – Vale</h2>
+
+    <div class="resumo">
+      <p><strong>Vale Norte:</strong> Atualmente, existem <strong>183 linhas</strong> em “PO incompletas” — pedidos aguardando peças indisponíveis para faturamento. A entrega completa é uma exigência da Vale.</p>
+      <p><strong>Vale Sul:</strong> Há <strong>111 linhas</strong> em importação. Fechamos o mês de novembro com <strong>30 linhas pendentes de embarque na China</strong>.</p>
+    </div>
+
+    <h3>Vale Norte – Controle de Pedidos</h3>
+    <img src="img/vale norte.png" alt="Controle Vale Norte" class="grafico">
+    <div class="legend">Gráfico 1: Controle Vale Norte</div>
+
+    <h3>Vale Sul – Controle de Pedidos</h3>
+    <img src="img/vale sul.png" alt="Controle Vale Sul" class="grafico">
+    <div class="legend">Gráfico 2: Controle Vale Sul</div>
+
+    <!-- Seção 2: OTIF -->
+    <h2>OTIF – On Time in Full</h2>
+
+    <div class="resumo">
+      <p>Fechamos novembro com <strong>OTIF de 75,8%</strong> e <strong>95 pedidos em aberto</strong>.</p>
+      <p>Importante: o pedido nasce como “NO” e torna-se “YES” quando entregue dentro do prazo — estamos próximos da meta de <strong>90%</strong>.</p>
+      <p>Em outubro tivemos o maior volume de linhas finalizadas. Segundo a Vale, há <strong>409 pedidos em atraso</strong>; nossa análise interna aponta <strong>180 pedidos em atraso</strong> — aguardando comprovantes para que a Vale dê baixa nas POs já entregues.</p>
+    </div>
+
+    <h3>Gráfico OTIF Vale</h3>
+    <img src="img/otif vale.png" alt="OTIF Vale" class="grafico">
+    <div class="legend">Gráfico 3: OTIF Vale — percentual de entregas dentro do prazo.</div>
+    <img src="img/otif vale XCMG.png" alt="OTIF Vale" class="grafico">
+    <div class="legend">Gráfico 4: Pedidos em atraso segundo análise XCMG</div>
+  </div>
+
+  <footer>
+    <img src="img/logo XCMG.png" class="footer-logo" alt="logo XCMG">
+    <p>XCMG Brasil • Mineração • 2025</p>
+  </footer>
+
+</body>
+</html>
